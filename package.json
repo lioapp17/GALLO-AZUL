@@ -1,0 +1,1 @@
+{"name":"gallo-azul-control","version":"1.0.0","private":true,"description":"Control diario de ingresos y egresos de Gallo Azul","scripts":{"test":"node --test tests/*.test.cjs"}}
